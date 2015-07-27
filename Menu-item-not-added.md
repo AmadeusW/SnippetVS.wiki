@@ -1,0 +1,2 @@
+`Package` needs to be decorated with `[ProvideAutoLoad(UIContextGuids80.SolutionExists)]` attribute
+for `Initialize` method to run. That's the method where the template hooked up the menu item code to.
